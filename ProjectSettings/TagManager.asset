@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - SlashHitbox
+  - Hazard
+  - SlotMachine
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - CollisionDetector
+  - SlashHitbox
+  - Player
+  - EnemyCollider
+  - PlayerCollision
+  - PokerChipCollision
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3170024653
+    locked: 0
+  - name: DecoBehind
+    uniqueID: 495928101
+    locked: 0
+  - name: Player
+    uniqueID: 1983089901
+    locked: 0
+  - name: enemy
+    uniqueID: 259415931
+    locked: 0
+  - name: DecoFront
+    uniqueID: 2645781253
+    locked: 0
+  - name: Foregorund
+    uniqueID: 2784501205
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
